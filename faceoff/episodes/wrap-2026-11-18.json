@@ -1,0 +1,871 @@
+{
+ "pair": "wrap-2026-11-18",
+ "slug": "wrap-2026-11-18",
+ "angle": "Gold's nine-day slide cracks Titan; SBI swims against the tide",
+ "show": "MARKET WRAP",
+ "stamp": "WED · 18 NOV 2026",
+ "format": "wrap",
+ "opening": "stat",
+ "look": "glass",
+ "motion": "cards",
+ "icons": [
+  "chart-candlestick",
+  "building-2",
+  "globe",
+  "landmark",
+  "mic",
+  "clock",
+  "file-text",
+  "circle"
+ ],
+ "voices": {
+  "n": "af_bella",
+  "a": "am_michael",
+  "b": "af_heart",
+  "c": "am_fenrir",
+  "r": "bm_george"
+ },
+ "hosts": {
+  "n": {
+   "name": "Priya",
+   "role": "Anchor",
+   "init": "P"
+  },
+  "a": {
+   "name": "Arjun",
+   "role": "Market Desk",
+   "init": "A",
+   "color": "#4DA3FF"
+  },
+  "b": {
+   "name": "Meera",
+   "role": "Corporate Desk",
+   "init": "M",
+   "color": "#FFB547"
+  },
+  "c": {
+   "name": "Kabir",
+   "role": "Global Desk",
+   "init": "K",
+   "color": "#B98CFF"
+  },
+  "r": {
+   "name": "Dr. Rao",
+   "role": "Economy & Commodities",
+   "init": "R",
+   "color": "#2DD4BF"
+  }
+ },
+ "ticker": [
+  "NIFTY 50 25,227.95 ▼ 0.63%",
+  "SENSEX 82,031.81 ▼ 0.61%",
+  "NIFTY BANK 62,038.65 ▼ 0.38%",
+  "NIFTY METAL ▼ 2.46%",
+  "NIFTY IT ▼ 1.24%",
+  "NIFTY PHARMA ▲ 0.15%",
+  "MCX GOLD ₹1,31,106 ▼ 2.32%",
+  "MCX SILVER ₹1,63,730 ▼ 3.52%",
+  "BRENT $92.11",
+  "USD/INR 93.44"
+ ],
+ "scenes": [
+  {
+   "type": "coldopen",
+   "tag": "TODAY",
+   "spec": {
+    "art": "gold",
+    "kicker": "MCX GOLD · SINCE 9 NOV",
+    "big": "−9%",
+    "label": "Nine days of falling gold. Today it cracked the jewellers.",
+    "crackBeat": 1,
+    "stamps": [
+     {
+      "name": "TITAN",
+      "v": -5.3,
+      "beat": 1
+     },
+     {
+      "name": "SBI",
+      "v": 2.38,
+      "beat": 2
+     }
+    ],
+    "source": [
+     "Trade Brains",
+     "NSE"
+    ],
+    "theme": "r"
+   },
+   "lines": [
+    [
+     "n",
+     "Gold has lost about nine percent in just nine days."
+    ],
+    [
+     "n",
+     "Today, that slide cracked Titan. It fell 5.3 percent, the worst stock in the Nifty."
+    ],
+    [
+     "n",
+     "But one giant went the other way."
+    ]
+   ]
+  },
+  {
+   "type": "sting",
+   "tag": "MARKET WRAP",
+   "spec": {
+    "title": "MARKET WRAP",
+    "date": "WED · 18 NOV 2026"
+   },
+   "lines": [
+    [
+     "pause",
+     2.6
+    ]
+   ]
+  },
+  {
+   "type": "desk",
+   "tag": "THE DESK",
+   "spec": {
+    "hosts": [
+     "a",
+     "b",
+     "n",
+     "c",
+     "r"
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "Good evening, I'm Priya. After a strong November run, the market took a clear step back today, and the selling was broad."
+    ],
+    [
+     "n",
+     "Our four desks have the full story. Arjun, how bad was it?"
+    ]
+   ]
+  },
+  {
+   "type": "scoreboard",
+   "tag": "THE CLOSE",
+   "spec": {
+    "desk": "a",
+    "source": [
+     "NSE",
+     "BSE",
+     "Business Today"
+    ],
+    "chipBeat": 2,
+    "cards": [
+     {
+      "name": "SENSEX",
+      "value": "82,031.81",
+      "pts": "−500.38",
+      "pct": -0.61,
+      "beat": 0,
+      "spark": [
+       [
+        "12 Nov",
+        81911.01
+       ],
+       [
+        "13 Nov",
+        81592.45
+       ],
+       [
+        "16 Nov",
+        82102.85
+       ],
+       [
+        "17 Nov",
+        82532.19
+       ],
+       [
+        "18 Nov",
+        82031.81
+       ]
+      ]
+     },
+     {
+      "name": "NIFTY 50",
+      "value": "25,227.95",
+      "pts": "−159.45",
+      "pct": -0.63,
+      "beat": 1,
+      "spark": [
+       [
+        "12 Nov",
+        25299.35
+       ],
+       [
+        "13 Nov",
+        25144.3
+       ],
+       [
+        "16 Nov",
+        25291.1
+       ],
+       [
+        "17 Nov",
+        25387.4
+       ],
+       [
+        "18 Nov",
+        25227.95
+       ]
+      ]
+     }
+    ],
+    "chips": [
+     {
+      "name": "Nifty Bank",
+      "pct": -0.38
+     },
+     {
+      "name": "Nifty Midcap 100",
+      "pct": -1.22
+     },
+     {
+      "name": "Nifty Smallcap 100",
+      "pct": -0.35
+     }
+    ]
+   },
+   "lines": [
+    [
+     "a",
+     "Not a crash, Priya, but a clear step back. Both the Sensex and the Nifty lost about six-tenths of a percent."
+    ],
+    [
+     "a",
+     "The Nifty gave up 159 points."
+    ],
+    [
+     "a",
+     "And mid-sized companies fell about twice as hard as the big names."
+    ]
+   ]
+  },
+  {
+   "type": "candle",
+   "tag": "THE DAY IN ONE CANDLE",
+   "spec": {
+    "o": 25323.15,
+    "h": 25390.8,
+    "l": 25141.8,
+    "c": 25227.95,
+    "prev": 25387.4,
+    "source": [
+     "NSE via Angel One"
+    ],
+    "notes": [
+     {
+      "text": "Opened 64 points below yesterday's close",
+      "beat": 0
+     },
+     {
+      "text": "Barely touched yesterday's close at the high",
+      "beat": 1
+     },
+     {
+      "text": "Fell to 25,141.80, then closed 86 points off the low",
+      "beat": 2
+     }
+    ],
+    "theme": "a"
+   },
+   "lines": [
+    [
+     "a",
+     "Here's the whole day in one candle. The Nifty opened lower,"
+    ],
+    [
+     "a",
+     "buyers tried a comeback, but it stalled right at yesterday's close,"
+    ],
+    [
+     "a",
+     "and then sellers took control. By the close, it had won back only part of the fall."
+    ]
+   ]
+  },
+  {
+   "type": "heatmap",
+   "tag": "SECTORS",
+   "spec": {
+    "source": [
+     "NSE",
+     "Kotak Neo"
+    ],
+    "tiles": [
+     {
+      "n": "Metal",
+      "v": -2.46,
+      "icon": "factory"
+     },
+     {
+      "n": "Auto",
+      "v": -1.35,
+      "icon": "car"
+     },
+     {
+      "n": "IT",
+      "v": -1.24,
+      "icon": "cpu"
+     },
+     {
+      "n": "Realty",
+      "v": -0.85,
+      "icon": "building"
+     },
+     {
+      "n": "Energy",
+      "v": -0.53,
+      "icon": "zap"
+     },
+     {
+      "n": "Bank",
+      "v": -0.38,
+      "icon": "landmark"
+     },
+     {
+      "n": "FMCG",
+      "v": -0.09,
+      "icon": "shopping-basket"
+     },
+     {
+      "n": "Pharma",
+      "v": 0.15,
+      "icon": "pill",
+      "beat": 1
+     }
+    ],
+    "breadth": {
+     "up": 15,
+     "down": 35,
+     "label": "NIFTY 50 STOCKS",
+     "beat": 2
+    },
+    "theme": "a"
+   },
+   "lines": [
+    [
+     "a",
+     "Look at this map. Nearly everything is red, and metals were hit hardest."
+    ],
+    [
+     "a",
+     "Autos and IT also slipped. Pharma and healthcare were the only bright spots."
+    ],
+    [
+     "a",
+     "Inside the Nifty, falling stocks outnumbered rising ones by more than two to one."
+    ]
+   ]
+  },
+  {
+   "type": "movers",
+   "tag": "MOVERS",
+   "spec": {
+    "source": [
+     "NSE via Angel One",
+     "Business Today"
+    ],
+    "gainBeat": 0,
+    "loseBeat": 1,
+    "gainers": [
+     {
+      "name": "State Bank of India",
+      "v": 2.38,
+      "price": "1,135.00",
+      "why": "3-month high"
+     },
+     {
+      "name": "Cipla",
+      "v": 2.09,
+      "price": "1,417.00",
+      "why": "defensive buying"
+     },
+     {
+      "name": "Tata Consumer",
+      "v": 1.66,
+      "price": "1,130.90"
+     }
+    ],
+    "losers": [
+     {
+      "name": "Titan Company",
+      "v": -5.3,
+      "price": "4,648.10",
+      "why": "gold slide"
+     },
+     {
+      "name": "HDFC Life",
+      "v": -3.29,
+      "price": "575.50"
+     },
+     {
+      "name": "Hindalco",
+      "v": -2.99,
+      "price": "900.00",
+      "why": "metals sell-off"
+     }
+    ],
+    "theme": "a"
+   },
+   "lines": [
+    [
+     "a",
+     "SBI led the gainers, with defensive names like Cipla close behind."
+    ],
+    [
+     "a",
+     "Titan was the day's biggest loser, and metal maker Hindalco also fell."
+    ],
+    [
+     "a",
+     "Analysts called it profit-booking after the indices hit nine-month highs."
+    ]
+   ]
+  },
+  {
+   "type": "desk",
+   "tag": "CROSS-DESK",
+   "spec": {
+    "hosts": [
+     "n",
+     "r"
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "Dr. Rao, Titan is a jewellery company. Is this really about gold?"
+    ],
+    [
+     "r",
+     "Very much, Priya. When gold falls this fast, jewellers' stock in trade loses value, and investors get nervous."
+    ]
+   ]
+  },
+  {
+   "type": "commod",
+   "tag": "COMMODITIES & RUPEE",
+   "spec": {
+    "desk": "r",
+    "source": [
+     "MCX via Kotak Neo",
+     "Trade Brains",
+     "PTI"
+    ],
+    "hero": {
+     "name": "MCX GOLD · DEC FUTURES",
+     "value": "₹1,31,106",
+     "pct": -2.32,
+     "unit": "per 10 grams",
+     "since": "▼ about 9% since 9 Nov",
+     "sinceBeat": 1,
+     "art": "gold",
+     "beat": 0
+    },
+    "tiles": [
+     {
+      "name": "MCX SILVER",
+      "value": "₹1,63,730",
+      "pct": -3.52,
+      "note": "per kg",
+      "art": "bar2",
+      "beat": 2
+     },
+     {
+      "name": "BRENT CRUDE",
+      "value": "$92.11",
+      "chg": "EASED",
+      "tone": "na",
+      "note": "per barrel, at 3:37 PM",
+      "art": "barrel",
+      "col": "#2DD4BF",
+      "beat": 4
+     },
+     {
+      "name": "RUPEE vs US DOLLAR",
+      "value": "93.44",
+      "chg": "+7 paise",
+      "tone": "up",
+      "note": "provisional close",
+      "art": "coin",
+      "beat": 5
+     }
+    ]
+   },
+   "lines": [
+    [
+     "r",
+     "Gold futures on the MCX fell more than two percent today."
+    ],
+    [
+     "r",
+     "Since November ninth, that's a slide of about nine percent."
+    ],
+    [
+     "r",
+     "Silver fell even harder."
+    ],
+    [
+     "r",
+     "Analysts blame a stronger US dollar, and it's weighing on metal stocks like Hindalco too."
+    ],
+    [
+     "r",
+     "There was some relief. Crude oil eased,"
+    ],
+    [
+     "r",
+     "and that helped the rupee gain a little against the dollar."
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "tag": "CORPORATE",
+   "spec": {
+    "desk": "b",
+    "source": [
+     "Business Standard"
+    ],
+    "cards": [
+     {
+      "kicker": "BROKERAGE VIEW",
+      "icon": "landmark",
+      "company": "State Bank of India",
+      "text": "Three-month high. Up 16% in November vs 10% for the Sensex. Jefferies: loans +18%, deposits +12%.",
+      "big": "+16% in Nov",
+      "tone": "up",
+      "col": "#3DDC97",
+      "beat": 1
+     },
+     {
+      "kicker": "ORDER WIN",
+      "icon": "sun",
+      "company": "ACME Solar",
+      "text": "Its arm signed a power purchase agreement with NTPC for a 150 MW hybrid project.",
+      "big": "150 MW",
+      "beat": 2
+     },
+     {
+      "kicker": "FUNDRAISE",
+      "icon": "plane",
+      "company": "SpiceJet",
+      "text": "Hit its 5% upper limit as the board meets to consider raising funds.",
+      "big": "+30% in 6 days",
+      "tone": "up",
+      "beat": 3
+     },
+     {
+      "kicker": "REGULATOR",
+      "icon": "shield-alert",
+      "company": "Caplin Point",
+      "text": "The US FDA flagged one of its plants for action.",
+      "big": "−13% in 3 days",
+      "tone": "dn",
+      "col": "#FF6B6B",
+      "beat": 4
+     }
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "Meera, which companies made news today?"
+    ],
+    [
+     "b",
+     "SBI, first. It's at a three-month high, and this month it has beaten the Sensex by a wide margin."
+    ],
+    [
+     "b",
+     "ACME Solar's arm will sell power to NTPC from a new hybrid project."
+    ],
+    [
+     "b",
+     "SpiceJet hit its upper limit as its board considers raising funds. The stock is up nearly a third in six sessions."
+    ],
+    [
+     "b",
+     "And Caplin Point has slid for three sessions after the US FDA flagged one of its plants."
+    ]
+   ]
+  },
+  {
+   "type": "desk",
+   "tag": "CROSS-DESK",
+   "spec": {
+    "hosts": [
+     "n",
+     "c"
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "Kabir, Nvidia's results were strong. So why didn't that help?"
+    ],
+    [
+     "c",
+     "Because investors are still worried about how much companies are spending on AI. That worry hit our IT stocks too."
+    ]
+   ]
+  },
+  {
+   "type": "globe",
+   "tag": "GLOBAL",
+   "spec": {
+    "desk": "c",
+    "source": [
+     "Yahoo Finance",
+     "Equentis",
+     "CNBC"
+    ],
+    "rot0": -60,
+    "rows": [
+     {
+      "name": "Japan · Nikkei 225",
+      "v": 0.28,
+      "note": "closed at 59,024",
+      "icon": "trending-up",
+      "lat": 35.7,
+      "lon": 139.7,
+      "beat": 0
+     },
+     {
+      "name": "Hong Kong · Hang Seng",
+      "v": -0.91,
+      "note": "closed at 23,295",
+      "icon": "trending-down",
+      "lat": 22.3,
+      "lon": 114.2,
+      "beat": 1
+     },
+     {
+      "name": "US dollar index",
+      "value": "19-month high",
+      "note": "touched on 18 Nov",
+      "icon": "dollar-sign",
+      "lat": 38.9,
+      "lon": -77.0,
+      "beat": 2
+     },
+     {
+      "name": "UK inflation",
+      "value": "3.6%",
+      "note": "one-year high, on record diesel prices",
+      "icon": "fuel",
+      "lat": 51.5,
+      "lon": -0.1,
+      "beat": 3
+     }
+    ],
+    "theme": "c"
+   },
+   "lines": [
+    [
+     "c",
+     "In Asia, Japan's market inched higher,"
+    ],
+    [
+     "c",
+     "while Hong Kong slipped almost one percent."
+    ],
+    [
+     "c",
+     "The US dollar is at a 19-month high, and a strong dollar usually pulls money away from markets like India."
+    ],
+    [
+     "c",
+     "And in Britain, record diesel prices pushed inflation to a one-year high."
+    ]
+   ]
+  },
+  {
+   "type": "numday",
+   "tag": "NUMBER OF THE DAY",
+   "spec": {
+    "big": "12",
+    "col": "#B98CFF",
+    "caption": "straight sessions of net buying by foreign investors, up to Tuesday",
+    "source": [
+     "CNBC-TV18"
+    ],
+    "theme": "c"
+   },
+   "lines": [
+    [
+     "n",
+     "Our number of the day is twelve. Foreign investors have been net buyers for twelve straight sessions."
+    ]
+   ]
+  },
+  {
+   "type": "flows",
+   "tag": "FLOWS",
+   "spec": {
+    "desk": "a",
+    "source": [
+     "NSE provisional data",
+     "Kotak Neo"
+    ],
+    "beat": 0,
+    "noteBeat": 2,
+    "days": [
+     {
+      "date": "4 Nov",
+      "fii": 7284.03,
+      "dii": -3712.23
+     },
+     {
+      "date": "5 Nov",
+      "fii": 14974.68,
+      "dii": -10444.54
+     },
+     {
+      "date": "6 Nov",
+      "fii": 13749.82,
+      "dii": -5968.7
+     },
+     {
+      "date": "9 Nov",
+      "fii": 7212.22,
+      "dii": -7172.53
+     },
+     {
+      "date": "11 Nov",
+      "fii": 12563.33,
+      "dii": -8434.53
+     },
+     {
+      "date": "12 Nov",
+      "fii": 7830.6,
+      "dii": -6331.17
+     },
+     {
+      "date": "13 Nov",
+      "fii": 5736.55,
+      "dii": -2253.58
+     },
+     {
+      "date": "16 Nov",
+      "fii": 4864.68,
+      "dii": -3519.05
+     },
+     {
+      "date": "17 Nov",
+      "fii": 4195.38,
+      "dii": 196.93
+     }
+    ],
+    "totals": [
+     {
+      "name": "FIIs · NOV SO FAR",
+      "value": "+₹88,363 cr",
+      "col": "#B98CFF",
+      "note": "net bought, to 17 Nov",
+      "beat": 1
+     },
+     {
+      "name": "DIIs · NOV SO FAR",
+      "value": "−₹52,411 cr",
+      "col": "#2DD4BF",
+      "note": "net sold, to 17 Nov",
+      "beat": 1
+     }
+    ],
+    "note": "Wednesday's provisional figures come out in the evening"
+   },
+   "lines": [
+    [
+     "a",
+     "Here's what that looks like. Foreign investors, in purple, bought on every one of these days."
+    ],
+    [
+     "a",
+     "Domestic institutions, in teal, were sellers on almost every day."
+    ],
+    [
+     "a",
+     "Wednesday's figures come out later this evening."
+    ]
+   ]
+  },
+  {
+   "type": "calendar",
+   "tag": "TOMORROW",
+   "spec": {
+    "dow": "THURSDAY",
+    "day": "19",
+    "mon": "NOV 2026",
+    "source": [
+     "Angel One",
+     "ANI",
+     "NDTV Profit"
+    ],
+    "items": [
+     {
+      "kicker": "IPO OPENS",
+      "icon": "pickaxe",
+      "title": "Mahanadi Coalfields · ₹8,981 cr offer",
+      "sub": "Coal India unit · ₹129–136 a share · closes 23 Nov",
+      "beat": 1
+     },
+     {
+      "kicker": "SME IPO OPENS",
+      "icon": "key-round",
+      "title": "Watrana Rentals · ₹120 cr",
+      "sub": "₹232–245 a share · NSE Emerge",
+      "beat": 2
+     },
+     {
+      "kicker": "WATCH",
+      "icon": "scale",
+      "title": "SEBI on margin trading rules",
+      "sub": "Chairman: no decision yet · longer market hours unlikely",
+      "col": "#FFB547",
+      "beat": 3
+     }
+    ],
+    "theme": "n"
+   },
+   "lines": [
+    [
+     "n",
+     "Before we go, here's what's coming up on Thursday."
+    ],
+    [
+     "n",
+     "Coal India's unit, Mahanadi Coalfields, opens its IPO, a nearly 9,000 crore rupee offer."
+    ],
+    [
+     "n",
+     "A smaller SME issue, Watrana Rentals, also opens."
+    ],
+    [
+     "n",
+     "And keep an eye on SEBI. Its chairman says no decision has been made yet on margin trading rules."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "tag": "",
+   "spec": {},
+   "lines": [
+    [
+     "n",
+     "That's the wrap. These are facts, not tips, so do your own research. Follow MarketSamachar for a new wrap every trading day."
+    ]
+   ]
+  }
+ ]
+}

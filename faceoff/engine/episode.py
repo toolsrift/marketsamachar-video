@@ -22,8 +22,8 @@ LOOKS = ["glass", "paper", "blueprint", "neon", "flat"]
 MOTIONS = ["canvas", "cards", "split"]
 VOICES = {"female": ["af_heart", "af_bella", "bf_emma"], "male": ["am_michael", "am_fenrir", "am_puck"]}
 MUSIC = {"glass": "pulse", "paper": "marimba", "blueprint": "cinematic", "neon": "lofi", "flat": "bright"}
-SPEED = {"documentary": 1.06, "debate": 1.1, "quiz": 1.08, "newsdesk": 1.16, "bullbear": 1.1, "panel": 1.1, "countdown": 1.12}
-GAP = {"documentary": .34, "debate": .42, "quiz": .3, "newsdesk": .22, "bullbear": .4, "panel": .38, "countdown": .3}
+SPEED = {"documentary": 1.06, "debate": 1.1, "quiz": 1.08, "newsdesk": 1.16, "bullbear": 1.1, "panel": 1.1, "countdown": 1.12, "wrap": 1.1}
+GAP = {"documentary": .34, "debate": .42, "quiz": .3, "newsdesk": .22, "bullbear": .4, "panel": .38, "countdown": .3, "wrap": .32}
 
 
 def recent(hist, key, n):
@@ -107,7 +107,7 @@ def build(args):
     icons = {n: (idir / f"{n}.svg").read_text().split("-->")[-1].strip() for n in names if (idir / f"{n}.svg").exists()}
     spec = dict(mode="episode", industry=ep.get("industry"), icons=icons, pair=ep["pair"], slug=ep["slug"], angle=ep.get("angle"), show=ep.get("show", "STOCK FACE-OFF"),
                 format=fmt, opening=ep.get("opening"), look=ep["look"], motion=ep["motion"], music=MUSIC[ep["look"]],
-                voices=ep["voices"], hosts=ep.get("hosts", {}), total=round(t, 4), scenes=scenes, var={}, env=env)
+                voices=ep["voices"], hosts=ep.get("hosts", {}), stamp=ep.get("stamp"), ticker=ep.get("ticker"), total=round(t, 4), scenes=scenes, var={}, env=env)
     (od / "spec.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False))
     (od / "spec.js").write_text("window.D=" + json.dumps(D, ensure_ascii=False) + ";window.V=" + json.dumps(spec, ensure_ascii=False) + ";")
     print(json.dumps(dict(slug=ep["slug"], total=round(t, 1), scenes=len(scenes), words=sum(len(" ".join(s["said"]).split()) for s in scenes))))

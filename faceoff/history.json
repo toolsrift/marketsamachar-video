@@ -102,5 +102,24 @@
    "b": "af_heart"
   },
   "date": "2026-11-18"
+ },
+ {
+  "slug": "wrap-2026-11-18",
+  "pair": "wrap-2026-11-18",
+  "kind": "wrap",
+  "format": "wrap",
+  "opening": "stat",
+  "look": "glass",
+  "motion": "cards",
+  "lead": "commodities",
+  "angle": "Gold's nine-day slide cracks Titan",
+  "voices": {
+   "n": "af_bella",
+   "a": "am_michael",
+   "b": "af_heart",
+   "c": "am_fenrir",
+   "r": "bm_george"
+  },
+  "date": "2026-11-19"
  }
 ]

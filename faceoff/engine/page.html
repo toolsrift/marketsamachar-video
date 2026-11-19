@@ -76,7 +76,7 @@ svg text{font-family:Inter;font-weight:700}
 #tick{left:0;right:0;top:1036px;height:44px;background:var(--ink);color:var(--bg);display:none;align-items:center;overflow:hidden;z-index:11}
 #tick .tl{flex:0 0 auto;height:44px;display:flex;align-items:center;padding:0 22px;background:var(--g);color:#07070e;font-family:Mono;font-weight:700;font-size:20px;letter-spacing:3px;z-index:2}
 #tickw{flex:1;overflow:hidden;white-space:nowrap}#tickt{display:inline-block;font-family:Mono;font-weight:700;font-size:21px;letter-spacing:1px;white-space:nowrap}
-.fmt-newsdesk #tick{display:flex}.fmt-newsdesk #foot{top:1004px}
+.fmt-newsdesk #tick,.fmt-wrap #tick{display:flex}.fmt-newsdesk #foot,.fmt-wrap #foot{top:1004px}
 .look-blueprint .card{border-style:dashed;border-radius:6px}
 .look-blueprint .ttl .t{text-transform:uppercase;letter-spacing:5px;font-weight:700}
 .look-blueprint .ttl .k{border-style:dashed;border-radius:2px}
@@ -114,7 +114,7 @@ function rise(e,t,s,d=.5,dy=40){const p=eo(P(t,s,d));st(e,{opacity:p,transform:`
 function pop(e,t,s,d=.45,f=.4){const p=P(t,s,d);st(e,{opacity:cl(p*3),transform:`scale(${f+(1-f)*eb(p)})`})}
 function slide(e,t,s,d=.5,dx=-60){const p=eo(P(t,s,d));st(e,{opacity:p,transform:`translateX(${(1-p)*dx}px)`})}
 function count(e,t,s,d,v,fmt){const p=eo(P(t,s,d));$(e).textContent=fmt(v*p)}
-$('foot').textContent='Educational only · Not investment advice · Not SEBI-registered · Data: Screener.in, company Q2 FY27 releases · '+D.asof;
+$('foot').textContent='Educational only · Not investment advice · Not SEBI-registered · Data: '+(D.dataNote||'Screener.in, company Q2 FY27 releases')+' · '+D.asof;
 const C={};
 /* ======================= COMPONENTS ======================= */
 // ---- intro
@@ -359,7 +359,7 @@ C.cta=(v,S)=>({html:`<div class="ab" id="ct_l" style="left:760px;top:170px;width
   <div id="ct_btn" style="position:relative;flex:0 0 470px;width:470px;height:110px;white-space:nowrap;border-radius:calc(var(--rad) * 4);background:#00FF88;color:#07070e;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:42px;letter-spacing:2px"><span id="ct_f1">+ FOLLOW</span><span id="ct_f2" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0">FOLLOWING ✓</span></div>
   <div class="num" style="font-family:Mono;font-size:44px;color:var(--gt)"><span id="ct_u"></span><span id="ct_c">|</span></div>
   <svg id="ct_cur" class="ab" style="left:300px;top:60px" width="80" height="80" viewBox="0 0 24 24"><path d="M4 2 L4 20 L9 15 L12.5 22 L15.5 20.5 L12 13.5 L19 13.5 Z" fill="#fff" stroke="#07070e" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
- <div class="ab" id="ct_h" style="left:0;width:1920px;top:910px;text-align:center;font-weight:700;font-size:30px" class="cs">${typeof NS!=='undefined'&&NS===1?'More stock deep dives every week':typeof NS!=='undefined'&&NS>2?'More industry round-ups every week':'More stock face-offs every week'}</div>`,
+ <div class="ab" id="ct_h" style="left:0;width:1920px;top:910px;text-align:center;font-weight:700;font-size:30px" class="cs">${V.format==='wrap'?'A new market wrap every trading day':typeof NS!=='undefined'&&NS===1?'More stock deep dives every week':typeof NS!=='undefined'&&NS>2?'More industry round-ups every week':'More stock face-offs every week'}</div>`,
  anim(t,b){const pl=P(t,.3,.6);st('ct_l',{opacity:cl(pl*3),transform:`scale(${eb(pl)})`});rise('ct_w',t,.6,.5);rise('ct_b',t,.9,.5);
   const tc=2.4,pc=eo(P(t,tc-.6,.55));st('ct_cur',{opacity:pc*(1-P(t,tc+1.2,.3)),transform:`translate(${(1-pc)*220}px,${(1-pc)*220}px)`});
   const on=t>tc+.08;st('ct_btn',{transform:`scale(${t>tc&&t<tc+.14?.94:1})`,background:on?'transparent':'#00FF88',color:on?'var(--gt)':'#07070e',border:on?'4px solid var(--gt)':'0'});
@@ -409,7 +409,7 @@ C.roce2=(S)=>{const all=[...A.ratio10,...B.ratio10],lo=Math.floor(Math.min(...al
 
 /* ======================= PHASE 3: EPISODE SCENE TYPES (1–3 stocks) ======================= */
 const E={};const KEYS=['a','b','c'].filter(k=>D[k]);const NS=KEYS.length;const SK=k=>D[k];
-const SCOL=s=>({a:'var(--a)',b:'var(--b)',c:'var(--c)',g:'var(--gt)',dn:'var(--dn)',up:'var(--up)',bench:'var(--sub)'})[s]||'var(--ink)';
+const SCOL=s=>({a:'var(--a)',b:'var(--b)',c:'var(--c)',g:'var(--gt)',dn:'var(--dn)',up:'var(--up)',bench:'var(--sub)'})[s]||(typeof s==='string'&&/^(#|var\(|rgb)/.test(s)?s:'var(--ink)');
 const NUMRE=/^([^\d−-]*?)(-|−)?([\d,]*\.?\d+)(.*)$/;
 function countStr(id,t,s,d,str){const e=$(id);if(!e)return;const m=String(str).match(NUMRE);if(!m){e.textContent=str;return}
  const raw=m[3].replace(/,/g,''),dec=(raw.split('.')[1]||'').length,v=parseFloat(raw)*eo(P(t,s,d));
@@ -575,14 +575,14 @@ E.classic=(sp,S)=>C[sp.key](sp.variant||0,S);
 E.cta=(sp,S)=>C.cta(0,S);
 
 // overlays: speaker pill (debate / bull-bear / panel), news-desk ticker
-const TALK=['debate','bullbear','panel'];
+const TALK=['debate','bullbear','panel','wrap'];
 function speakerPill(S,t){const el=$('spk');if(!TALK.includes(V.format)||!S.clips||S.type==='desk'){el.style.opacity=0;return}
  let best=null,bo=0;for(const c of S.clips){const o=cl((t-(c[1]-.2))/.2)*(1-cl((t-(c[1]+c[2]+.15))/.3));if(o>bo){bo=o;best=c}}
  if(!best){el.style.opacity=0;return}
  const H=V.hosts[best[3]]||{},col=H.color?SCOL(H.color):best[3]==='n'?'var(--gt)':SCOL(best[3]),env=(V.env||{})[best[0]]||[],lv=env[Math.max(0,Math.floor((t-best[1])*30))]||0;
  el.innerHTML=`<div class="av" style="background:${col};box-shadow:0 0 0 ${4+lv*16}px color-mix(in srgb,${col} 35%,transparent)">${H.init||'•'}</div><div><div class="nm">${H.name||''}</div><div class="fr" style="color:${col}">${H.role||''}</div></div>`;
  el.style.opacity=bo;el.style.borderColor=col}
-const TICK=(()=>{if(V.format!=='newsdesk')return '';const r=S2=>`${S2.tick} ₹${inr(S2.price)}  ${S2.ret['1Y']>=0?'▲':'▼'} ${Math.abs(S2.ret['1Y'])}% 1Y`;
+const TICK=(()=>{if(V.format==='wrap')return V.ticker?V.ticker.join('   ◆   ')+'   ◆   ':'';if(V.format!=='newsdesk')return '';const r=S2=>`${S2.tick} ₹${inr(S2.price)}  ${S2.ret['1Y']>=0?'▲':'▼'} ${Math.abs(S2.ret['1Y'])}% 1Y`;
  const m=(lab,f)=>`${lab} `+KEYS.map(k=>f(SK(k))).join(' · ');
  return [...KEYS.map(k=>r(SK(k))),m('P/E',s=>s.pe),m('ROE',s=>s.roe+'%'),m('Div yield',s=>s.dy+'%'),m('M-cap',s=>'₹'+Lc(s.mcap)+' L Cr')].join('   ◆   ')+'   ◆   '})();
 
@@ -618,7 +618,7 @@ window.seek=function(T){let i=0;while(i<SC.length-1&&T>=SC[i+1].start)i++;const 
   st(EL[i],{transform:i>0?`translateX(${(1-p)*1300}px) rotateY(${-(1-p)*38}deg) scale(${.82+.18*p})`:'none',opacity:i>0?p:1})}
  if(i>0&&p<1)frame(i-1,T-SC[i-1].start);frame(i,t);
  const ph=S.key==='cta'?1-P(t,0,.5):(i===0?P(t,1.4,.6):1);st('hdr',{opacity:ph});
- if(V.mode==='episode')$('hsec').innerHTML=`${S.tag?`<b>${S.tag}</b>`:V.show} · ${NS===1?A.tick+' DEEP DIVE':KEYS.map(k=>SK(k).tick).join(' vs ')}`;
+ if(V.mode==='episode')$('hsec').innerHTML=`${S.tag?`<b>${S.tag}</b>`:V.show} · ${V.format==='wrap'?(V.stamp||'MARKET WRAP'):NS===1?A.tick+' DEEP DIVE':KEYS.map(k=>SK(k).tick).join(' vs ')}`;
  else $('hsec').innerHTML=V.structure==='timeline'?['THEN','NOW','NEXT'].map(x=>x===S.part||(x==='NEXT'&&S.part==='WRAP')?`<b>● ${x}</b>`:`○ ${x}`).join(' ── ')+` · ${A.tick} vs ${B.tick}`
   :V.structure==='case'&&S.part?`<b>${S.part}</b> · ${A.tick} vs ${B.tick}`
   :S.num?(V.structure==='rounds'?`ROUND <b>${S.num}</b> / ${NSC}`:`CHAPTER <b>${S.num}</b> / ${NSC}`)+` · ${A.tick} vs ${B.tick}`:`STOCK FACE-OFF · ${A.tick} vs ${B.tick}`;

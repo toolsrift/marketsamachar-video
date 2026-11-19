@@ -85,3 +85,11 @@ The data file decides the count: keys `a`, `b`, `c` (single stock = `a` only; ad
 - **3 stocks (industry round-up):** formats panel · countdown · documentary · quiz. Panel = Arjun (a), Meera (b), Kabir (c), Priya moderating at a 4-seat desk.
   New `podium` (ranks on ONE metric, labelled "ranked on this metric only") and `scorecard` (stocks × metrics grid). `duel` becomes a table.
 - Every scene type and the banking/IT/auto signature charts lay out for 1–3 stocks. Third-stock colour `--c` per look. No overall winner, ever.
+
+## Daily Market Wrap (wrap format)
+`episodes/wrap-<date>.json` with `"format": "wrap"` plus a small `data/wrap-<date>.json` (asof, dataNote). The scene types live in `engine/wrap.js`:
+coldopen (hook + illustration) · sting · desk (5 seats, or a 2-person two-shot for cross-desk questions) · scoreboard · candle (the day's OHLC vs yesterday) ·
+heatmap (sectors + breadth) · movers · commod (gold/silver/crude/rupee) · cards (corporate news) · globe (world markets) · numday · flows (FII/DII) · calendar (tomorrow).
+Any scene with `"desk": "a|b|c|r"` gets that desk's bumper, and every scene shows its `"source"` on screen. Episode-level `stamp` (header) and `ticker` (bottom crawl).
+Cast: Priya (n, anchor) · Arjun (a, Market) · Meera (b, Corporate) · Kabir (c, Global) · Dr. Rao (r, Economy & Commodities). The day's story decides the lead desk and the order.
+Rules: facts only, every number from a source checked at build time, no predictions, levels or tips. Rotate look, motion and opening (check history.json).

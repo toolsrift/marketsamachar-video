@@ -4,7 +4,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent; ENG = ROOT / "engine"
 pair, mode = sys.argv[1], sys.argv[2]; OD = ROOT / "out" / pair
 spec = json.load(open(OD / "spec.json")); FPS = 30; W, H = 1920, 1080
 page = ENG / f"page_{pair}.html"
-extra = "".join((ENG / f).read_text() + "\n" for f in ("hosts.js", "packs.js"))
+extra = "".join((ENG / f).read_text() + "\n" for f in ("hosts.js", "packs.js", "wrap.js"))
 custom = ROOT / "episodes" / f"{spec.get('slug', '')}.js"
 if spec.get("mode") == "episode" and custom.exists(): extra += custom.read_text()
 html = (ENG / "page.html").read_text().replace('src="SPEC"', f'src="../out/{pair}/spec.js"')

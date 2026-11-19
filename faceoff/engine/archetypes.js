@@ -1,6 +1,6 @@
 /* ======================= PHASE 3: EPISODE SCENE TYPES (1–3 stocks) ======================= */
 const E={};const KEYS=['a','b','c'].filter(k=>D[k]);const NS=KEYS.length;const SK=k=>D[k];
-const SCOL=s=>({a:'var(--a)',b:'var(--b)',c:'var(--c)',g:'var(--gt)',dn:'var(--dn)',up:'var(--up)',bench:'var(--sub)'})[s]||'var(--ink)';
+const SCOL=s=>({a:'var(--a)',b:'var(--b)',c:'var(--c)',g:'var(--gt)',dn:'var(--dn)',up:'var(--up)',bench:'var(--sub)'})[s]||(typeof s==='string'&&/^(#|var\(|rgb)/.test(s)?s:'var(--ink)');
 const NUMRE=/^([^\d−-]*?)(-|−)?([\d,]*\.?\d+)(.*)$/;
 function countStr(id,t,s,d,str){const e=$(id);if(!e)return;const m=String(str).match(NUMRE);if(!m){e.textContent=str;return}
  const raw=m[3].replace(/,/g,''),dec=(raw.split('.')[1]||'').length,v=parseFloat(raw)*eo(P(t,s,d));
@@ -166,7 +166,7 @@ E.classic=(sp,S)=>C[sp.key](sp.variant||0,S);
 E.cta=(sp,S)=>C.cta(0,S);
 
 // overlays: speaker pill (debate / bull-bear / panel), news-desk ticker
-const TALK=['debate','bullbear','panel'];
+const TALK=['debate','bullbear','panel','wrap'];
 function speakerPill(S,t){const el=$('spk');if(!TALK.includes(V.format)||!S.clips||S.type==='desk'){el.style.opacity=0;return}
  let best=null,bo=0;for(const c of S.clips){const o=cl((t-(c[1]-.2))/.2)*(1-cl((t-(c[1]+c[2]+.15))/.3));if(o>bo){bo=o;best=c}}
  if(!best){el.style.opacity=0;return}
