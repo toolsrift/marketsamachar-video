@@ -1,0 +1,913 @@
+{
+ "pair": "wrap-2026-11-18-te",
+ "slug": "wrap-2026-11-18-te",
+ "angle": "Gold's nine-day slide cracks Titan; SBI swims against the tide",
+ "show": "మార్కెట్ ర్యాప్",
+ "stamp": "బుధవారం · 18 NOV 2026",
+ "format": "wrap",
+ "opening": "stat",
+ "look": "glass",
+ "motion": "cards",
+ "icons": [
+  "chart-candlestick",
+  "building-2",
+  "globe",
+  "landmark",
+  "mic",
+  "clock",
+  "file-text",
+  "circle"
+ ],
+ "voices": {
+  "n": "hf_alpha*0.75+af_bella*0.25",
+  "a": "hm_psi*0.7+am_michael*0.3",
+  "b": "hf_beta*0.75+af_heart*0.25",
+  "c": "hm_omega*0.7+am_fenrir*0.3",
+  "r": "hm_omega*0.6+bm_george*0.4@0.94"
+ },
+ "hosts": {
+  "n": {
+   "name": "ప్రియ",
+   "role": "యాంకర్",
+   "init": "P"
+  },
+  "a": {
+   "name": "అర్జున్",
+   "role": "మార్కెట్ డెస్క్",
+   "init": "A",
+   "color": "#4DA3FF"
+  },
+  "b": {
+   "name": "మీరా",
+   "role": "కార్పొరేట్ డెస్క్",
+   "init": "M",
+   "color": "#FFB547"
+  },
+  "c": {
+   "name": "కబీర్",
+   "role": "గ్లోబల్ డెస్క్",
+   "init": "K",
+   "color": "#B98CFF"
+  },
+  "r": {
+   "name": "డా. రావు",
+   "role": "ఎకానమీ & కమోడిటీస్",
+   "init": "R",
+   "color": "#2DD4BF"
+  }
+ },
+ "ticker": [
+  "NIFTY 50 25,227.95 ▼ 0.63%",
+  "SENSEX 82,031.81 ▼ 0.61%",
+  "NIFTY BANK 62,038.65 ▼ 0.38%",
+  "NIFTY METAL ▼ 2.46%",
+  "NIFTY IT ▼ 1.24%",
+  "NIFTY PHARMA ▲ 0.15%",
+  "MCX GOLD ₹1,31,106 ▼ 2.32%",
+  "MCX SILVER ₹1,63,730 ▼ 3.52%",
+  "BRENT $92.11",
+  "USD/INR 93.44"
+ ],
+ "scenes": [
+  {
+   "type": "coldopen",
+   "tag": "ఈరోజు",
+   "spec": {
+    "art": "gold",
+    "kicker": "MCX బంగారం · 9 NOV నుంచి",
+    "big": "−9%",
+    "label": "తొమ్మిది రోజులుగా పడుతున్న బంగారం. ఈరోజు jewellers కి షాక్.",
+    "crackBeat": 1,
+    "stamps": [
+     {
+      "name": "TITAN",
+      "v": -5.3,
+      "beat": 1
+     },
+     {
+      "name": "SBI",
+      "v": 2.38,
+      "beat": 2
+     }
+    ],
+    "source": [
+     "Trade Brains",
+     "NSE"
+    ],
+    "theme": "r"
+   },
+   "lines": [
+    [
+     "n",
+     "గత తొమ్మిది రోజుల్లో బంగారం ధర దాదాపు తొమ్మిది శాతం పడిపోయింది."
+    ],
+    [
+     "n",
+     "ఈరోజు ఆ దెబ్బ Titan మీద పడింది. Nifty లో అన్నిటికంటే ఎక్కువగా, 5.3 శాతం పడిపోయింది."
+    ],
+    [
+     "n",
+     "కానీ ఒక పెద్ద బ్యాంక్ మాత్రం రివర్స్‌లో వెళ్ళింది."
+    ]
+   ]
+  },
+  {
+   "type": "sting",
+   "tag": "మార్కెట్ ర్యాప్",
+   "spec": {
+    "title": "మార్కెట్ ర్యాప్",
+    "date": "బుధవారం · 18 NOV 2026"
+   },
+   "lines": [
+    [
+     "pause",
+     2.6
+    ]
+   ]
+  },
+  {
+   "type": "desk",
+   "tag": "డెస్క్",
+   "spec": {
+    "hosts": [
+     "a",
+     "b",
+     "n",
+     "c",
+     "r"
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "నమస్కారం అండి, నేను ప్రియ. November లో మంచి ర్యాలీ తర్వాత, ఈరోజు మార్కెట్ ఒక అడుగు వెనక్కి వేసింది. అమ్మకాలు దాదాపు అన్ని వైపులా కనిపించాయి."
+    ],
+    [
+     "n",
+     "మా నాలుగు డెస్క్‌ల దగ్గర పూర్తి కథ ఉంది. అర్జున్, ఎంత పడిందండీ?"
+    ]
+   ]
+  },
+  {
+   "type": "scoreboard",
+   "tag": "క్లోజింగ్",
+   "spec": {
+    "desk": "a",
+    "source": [
+     "NSE",
+     "BSE",
+     "Business Today"
+    ],
+    "chipBeat": 2,
+    "cards": [
+     {
+      "name": "SENSEX",
+      "value": "82,031.81",
+      "pts": "−500.38",
+      "pct": -0.61,
+      "beat": 0,
+      "spark": [
+       [
+        "12 Nov",
+        81911.01
+       ],
+       [
+        "13 Nov",
+        81592.45
+       ],
+       [
+        "16 Nov",
+        82102.85
+       ],
+       [
+        "17 Nov",
+        82532.19
+       ],
+       [
+        "18 Nov",
+        82031.81
+       ]
+      ]
+     },
+     {
+      "name": "NIFTY 50",
+      "value": "25,227.95",
+      "pts": "−159.45",
+      "pct": -0.63,
+      "beat": 1,
+      "spark": [
+       [
+        "12 Nov",
+        25299.35
+       ],
+       [
+        "13 Nov",
+        25144.3
+       ],
+       [
+        "16 Nov",
+        25291.1
+       ],
+       [
+        "17 Nov",
+        25387.4
+       ],
+       [
+        "18 Nov",
+        25227.95
+       ]
+      ]
+     }
+    ],
+    "chips": [
+     {
+      "name": "Nifty Bank",
+      "pct": -0.38
+     },
+     {
+      "name": "Nifty Midcap 100",
+      "pct": -1.22
+     },
+     {
+      "name": "Nifty Smallcap 100",
+      "pct": -0.35
+     }
+    ]
+   },
+   "lines": [
+    [
+     "a",
+     "Crash ఏమీ కాదు ప్రియ గారు, కానీ స్పష్టమైన వెనకడుగు. Sensex, Nifty రెండూ సుమారు 0.6 శాతం పడ్డాయి."
+    ],
+    [
+     "a",
+     "Nifty 159 points కోల్పోయింది."
+    ],
+    [
+     "a",
+     "Midcap కంపెనీలు అయితే, పెద్ద కంపెనీల కంటే దాదాపు రెట్టింపు పడ్డాయి."
+    ]
+   ]
+  },
+  {
+   "type": "candle",
+   "tag": "ఒక్క క్యాండిల్‌లో రోజు",
+   "spec": {
+    "o": 25323.15,
+    "h": 25390.8,
+    "l": 25141.8,
+    "c": 25227.95,
+    "prev": 25387.4,
+    "source": [
+     "NSE via Angel One"
+    ],
+    "notes": [
+     {
+      "text": "నిన్నటి క్లోజ్ కంటే 64 points కింద ఓపెన్",
+      "beat": 0
+     },
+     {
+      "text": "గరిష్ఠం దగ్గర నిన్నటి క్లోజ్‌ని కేవలం తాకింది",
+      "beat": 1
+     },
+     {
+      "text": "25,141.80 కి పడి, కనిష్ఠం నుంచి 86 points పైన క్లోజ్",
+      "beat": 2
+     }
+    ],
+    "theme": "a"
+   },
+   "lines": [
+    [
+     "a",
+     "ఈరోజు మొత్తాన్ని ఒక్క candle లో చూద్దాం. Nifty కిందే open అయింది,"
+    ],
+    [
+     "a",
+     "buyers పైకి లాగడానికి ప్రయత్నించారు, కానీ నిన్నటి close దగ్గరే ఆగిపోయింది,"
+    ],
+    [
+     "a",
+     "తర్వాత sellers పట్టు సాధించారు. Close అయ్యేసరికి, పడిన దాంట్లో కొంచెమే తిరిగి వచ్చింది."
+    ]
+   ]
+  },
+  {
+   "type": "heatmap",
+   "tag": "సెక్టార్లు",
+   "spec": {
+    "source": [
+     "NSE",
+     "Kotak Neo"
+    ],
+    "tiles": [
+     {
+      "n": "Metal",
+      "v": -2.46,
+      "icon": "factory"
+     },
+     {
+      "n": "Auto",
+      "v": -1.35,
+      "icon": "car"
+     },
+     {
+      "n": "IT",
+      "v": -1.24,
+      "icon": "cpu"
+     },
+     {
+      "n": "Realty",
+      "v": -0.85,
+      "icon": "building"
+     },
+     {
+      "n": "Energy",
+      "v": -0.53,
+      "icon": "zap"
+     },
+     {
+      "n": "Bank",
+      "v": -0.38,
+      "icon": "landmark"
+     },
+     {
+      "n": "FMCG",
+      "v": -0.09,
+      "icon": "shopping-basket"
+     },
+     {
+      "n": "Pharma",
+      "v": 0.15,
+      "icon": "pill",
+      "beat": 1
+     }
+    ],
+    "breadth": {
+     "up": 15,
+     "down": 35,
+     "label": "NIFTY 50 స్టాక్స్",
+     "beat": 2
+    },
+    "theme": "a"
+   },
+   "lines": [
+    [
+     "a",
+     "ఈ map చూడండి. దాదాపు అంతా ఎరుపే. Metal stocks ఎక్కువగా దెబ్బతిన్నాయి."
+    ],
+    [
+     "a",
+     "Auto, IT కూడా పడ్డాయి. Pharma, healthcare మాత్రమే కాస్త నిలబడ్డాయి."
+    ],
+    [
+     "a",
+     "Nifty లో పెరిగిన ప్రతి ఒక్క stock కి, రెండు కంటే ఎక్కువ stocks పడ్డాయి."
+    ]
+   ]
+  },
+  {
+   "type": "movers",
+   "tag": "మూవర్స్",
+   "spec": {
+    "source": [
+     "NSE via Angel One",
+     "Business Today"
+    ],
+    "gainBeat": 0,
+    "loseBeat": 1,
+    "gainers": [
+     {
+      "name": "State Bank of India",
+      "v": 2.38,
+      "price": "1,135.00",
+      "why": "3 నెలల గరిష్ఠం"
+     },
+     {
+      "name": "Cipla",
+      "v": 2.09,
+      "price": "1,417.00",
+      "why": "defensive కొనుగోళ్లు"
+     },
+     {
+      "name": "Tata Consumer",
+      "v": 1.66,
+      "price": "1,130.90"
+     }
+    ],
+    "losers": [
+     {
+      "name": "Titan Company",
+      "v": -5.3,
+      "price": "4,648.10",
+      "why": "బంగారం పతనం"
+     },
+     {
+      "name": "HDFC Life",
+      "v": -3.29,
+      "price": "575.50"
+     },
+     {
+      "name": "Hindalco",
+      "v": -2.99,
+      "price": "900.00",
+      "why": "మెటల్ అమ్మకాలు"
+     }
+    ],
+    "theme": "a"
+   },
+   "lines": [
+    [
+     "a",
+     "Gainers లో SBI ముందుంది, Cipla లాంటి defensive stocks వెనకే ఉన్నాయి."
+    ],
+    [
+     "a",
+     "ఈరోజు ఎక్కువగా పడింది Titan. Metal కంపెనీ Hindalco కూడా పడింది."
+    ],
+    [
+     "a",
+     "Indices తొమ్మిది నెలల గరిష్ఠానికి చేరిన తర్వాత, ఇది profit-booking అని analysts అంటున్నారు."
+    ]
+   ]
+  },
+  {
+   "type": "desk",
+   "tag": "క్రాస్-డెస్క్",
+   "spec": {
+    "hosts": [
+     "n",
+     "r"
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "రావు గారు, Titan ఒక jewellery కంపెనీ. ఇది నిజంగా బంగారం వల్లేనా?"
+    ],
+    [
+     "r",
+     "అవునమ్మా ప్రియ. బంగారం ఇంత వేగంగా పడితే, jewellers దగ్గర ఉన్న stock విలువ తగ్గిపోతుంది, investors కి టెన్షన్ మొదలవుతుంది."
+    ]
+   ]
+  },
+  {
+   "type": "commod",
+   "tag": "కమోడిటీస్ & రూపాయి",
+   "spec": {
+    "desk": "r",
+    "source": [
+     "MCX via Kotak Neo",
+     "Trade Brains",
+     "PTI"
+    ],
+    "hero": {
+     "name": "MCX బంగారం · DEC FUTURES",
+     "value": "₹1,31,106",
+     "pct": -2.32,
+     "unit": "10 గ్రాములకు",
+     "since": "▼ 9 Nov నుంచి సుమారు 9%",
+     "sinceBeat": 1,
+     "art": "gold",
+     "beat": 0
+    },
+    "tiles": [
+     {
+      "name": "MCX వెండి",
+      "value": "₹1,63,730",
+      "pct": -3.52,
+      "note": "కిలోకి",
+      "art": "bar2",
+      "beat": 2
+     },
+     {
+      "name": "బ్రెంట్ క్రూడ్",
+      "value": "$92.11",
+      "chg": "తగ్గింది",
+      "tone": "na",
+      "note": "బ్యారెల్‌కి, 3:37 PM కి",
+      "art": "barrel",
+      "col": "#2DD4BF",
+      "beat": 4
+     },
+     {
+      "name": "రూపాయి vs US డాలర్",
+      "value": "93.44",
+      "chg": "+7 పైసలు",
+      "tone": "up",
+      "note": "ప్రొవిజనల్ క్లోజ్",
+      "art": "coin",
+      "beat": 5
+     }
+    ]
+   },
+   "lines": [
+    [
+     "r",
+     "MCX లో gold futures ఈరోజు రెండు శాతానికి పైగా పడ్డాయి."
+    ],
+    [
+     "r",
+     "November తొమ్మిది నుంచి చూస్తే, సుమారు తొమ్మిది శాతం పతనం."
+    ],
+    [
+     "r",
+     "Silver ఇంకా ఎక్కువగా పడింది."
+    ],
+    [
+     "r",
+     "US dollar బలపడటమే కారణం అని analysts అంటున్నారు. అది Hindalco లాంటి metal stocks మీద కూడా ఒత్తిడి పెడుతోంది."
+    ],
+    [
+     "r",
+     "కొంచెం ఊరట కూడా ఉంది. Crude oil తగ్గింది,"
+    ],
+    [
+     "r",
+     "దాంతో dollar తో పోలిస్తే, రూపాయి కొంచెం బలపడింది."
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "tag": "కార్పొరేట్",
+   "spec": {
+    "desk": "b",
+    "source": [
+     "Business Standard"
+    ],
+    "cards": [
+     {
+      "kicker": "బ్రోకరేజ్ వ్యూ",
+      "icon": "landmark",
+      "company": "State Bank of India",
+      "text": "3 నెలల గరిష్ఠం. November లో 16% పెరుగుదల, Sensex 10%. Jefferies: loans +18%, deposits +12%.",
+      "big": "Nov లో +16%",
+      "tone": "up",
+      "col": "#3DDC97",
+      "beat": 1
+     },
+     {
+      "kicker": "ఆర్డర్ విన్",
+      "icon": "sun",
+      "company": "ACME Solar",
+      "text": "అనుబంధ సంస్థ 150 MW hybrid project కోసం NTPC తో power purchase agreement చేసుకుంది.",
+      "big": "150 MW",
+      "beat": 2
+     },
+     {
+      "kicker": "నిధుల సేకరణ",
+      "icon": "plane",
+      "company": "SpiceJet",
+      "text": "నిధుల సేకరణ పై board సమావేశం. 5% upper limit తాకింది.",
+      "big": "6 రోజుల్లో +30%",
+      "tone": "up",
+      "beat": 3
+     },
+     {
+      "kicker": "రెగ్యులేటర్",
+      "icon": "shield-alert",
+      "company": "Caplin Point",
+      "text": "US FDA ఒక plant మీద చర్యలకు సూచించింది.",
+      "big": "3 రోజుల్లో −13%",
+      "tone": "dn",
+      "col": "#FF6B6B",
+      "beat": 4
+     }
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "మీరా, ఈరోజు ఏ కంపెనీలు వార్తల్లో ఉన్నాయి?"
+    ],
+    [
+     "b",
+     "ముందుగా SBI. మూడు నెలల గరిష్ఠానికి చేరింది, ఈ నెలలో Sensex కంటే చాలా ముందుంది."
+    ],
+    [
+     "b",
+     "ACME Solar అనుబంధ సంస్థ, కొత్త hybrid project నుంచి NTPC కి కరెంట్ అమ్మే deal చేసుకుంది."
+    ],
+    [
+     "b",
+     "SpiceJet board నిధుల సేకరణ గురించి ఆలోచిస్తుండటంతో, stock upper limit తాకింది. ఆరు sessions లో దాదాపు మూడో వంతు పెరిగింది."
+    ],
+    [
+     "b",
+     "ఇక Caplin Point, US FDA ఒక plant మీద చర్యలకు సూచించడంతో, మూడు sessions గా పడుతూనే ఉంది."
+    ]
+   ]
+  },
+  {
+   "type": "desk",
+   "tag": "క్రాస్-డెస్క్",
+   "spec": {
+    "hosts": [
+     "n",
+     "c"
+    ]
+   },
+   "lines": [
+    [
+     "n",
+     "కబీర్, Nvidia results బాగానే వచ్చాయి కదా. మరి ఎందుకు ఉపయోగపడలేదు?"
+    ],
+    [
+     "c",
+     "ఎందుకంటే కంపెనీలు AI మీద ఎంత ఖర్చు పెడుతున్నాయో అని investors ఇంకా ఆందోళనలో ఉన్నారు. ఆ భయం మన IT stocks మీద కూడా పడింది."
+    ]
+   ]
+  },
+  {
+   "type": "globe",
+   "tag": "గ్లోబల్",
+   "spec": {
+    "desk": "c",
+    "source": [
+     "Yahoo Finance",
+     "Equentis",
+     "CNBC"
+    ],
+    "rot0": -60,
+    "rows": [
+     {
+      "name": "జపాన్ · Nikkei 225",
+      "v": 0.28,
+      "note": "59,024 వద్ద క్లోజ్",
+      "icon": "trending-up",
+      "lat": 35.7,
+      "lon": 139.7,
+      "beat": 0
+     },
+     {
+      "name": "హాంకాంగ్ · Hang Seng",
+      "v": -0.91,
+      "note": "23,295 వద్ద క్లోజ్",
+      "icon": "trending-down",
+      "lat": 22.3,
+      "lon": 114.2,
+      "beat": 1
+     },
+     {
+      "name": "US dollar index",
+      "value": "19 నెలల గరిష్ఠం",
+      "note": "18 Nov న తాకింది",
+      "icon": "dollar-sign",
+      "lat": 38.9,
+      "lon": -77.0,
+      "beat": 2
+     },
+     {
+      "name": "UK ద్రవ్యోల్బణం",
+      "value": "3.6%",
+      "note": "ఏడాది గరిష్ఠం, రికార్డు diesel ధరలతో",
+      "icon": "fuel",
+      "lat": 51.5,
+      "lon": -0.1,
+      "beat": 3
+     }
+    ],
+    "theme": "c"
+   },
+   "lines": [
+    [
+     "c",
+     "Asia లో, Japan market కొంచెం పెరిగింది,"
+    ],
+    [
+     "c",
+     "Hong Kong మాత్రం దాదాపు ఒక శాతం పడింది."
+    ],
+    [
+     "c",
+     "US dollar index 19 నెలల గరిష్ఠానికి చేరింది. Dollar బలంగా ఉంటే, సాధారణంగా India లాంటి markets నుంచి డబ్బు బయటికి వెళ్తుంది."
+    ],
+    [
+     "c",
+     "Britain లో diesel ధరలు రికార్డు స్థాయికి చేరడంతో, inflation ఏడాది గరిష్ఠానికి చేరింది."
+    ]
+   ]
+  },
+  {
+   "type": "numday",
+   "tag": "ఈరోజు నంబర్",
+   "spec": {
+    "big": "12",
+    "col": "#B98CFF",
+    "caption": "విదేశీ investors వరుసగా కొన్న sessions, మంగళవారం వరకు",
+    "source": [
+     "CNBC-TV18"
+    ],
+    "theme": "c"
+   },
+   "lines": [
+    [
+     "n",
+     "ఈరోజు నంబర్, పన్నెండు. విదేశీ investors వరుసగా పన్నెండు sessions నుంచి కొంటూనే ఉన్నారు."
+    ]
+   ]
+  },
+  {
+   "type": "flows",
+   "tag": "ఫ్లోస్",
+   "spec": {
+    "desk": "a",
+    "source": [
+     "NSE provisional data",
+     "Kotak Neo"
+    ],
+    "beat": 0,
+    "noteBeat": 2,
+    "days": [
+     {
+      "date": "4 Nov",
+      "fii": 7284.03,
+      "dii": -3712.23
+     },
+     {
+      "date": "5 Nov",
+      "fii": 14974.68,
+      "dii": -10444.54
+     },
+     {
+      "date": "6 Nov",
+      "fii": 13749.82,
+      "dii": -5968.7
+     },
+     {
+      "date": "9 Nov",
+      "fii": 7212.22,
+      "dii": -7172.53
+     },
+     {
+      "date": "11 Nov",
+      "fii": 12563.33,
+      "dii": -8434.53
+     },
+     {
+      "date": "12 Nov",
+      "fii": 7830.6,
+      "dii": -6331.17
+     },
+     {
+      "date": "13 Nov",
+      "fii": 5736.55,
+      "dii": -2253.58
+     },
+     {
+      "date": "16 Nov",
+      "fii": 4864.68,
+      "dii": -3519.05
+     },
+     {
+      "date": "17 Nov",
+      "fii": 4195.38,
+      "dii": 196.93
+     }
+    ],
+    "totals": [
+     {
+      "name": "FIIs · NOV ఇప్పటివరకు",
+      "value": "+₹88,363 cr",
+      "col": "#B98CFF",
+      "note": "నికర కొనుగోళ్లు, 17 Nov వరకు",
+      "beat": 1
+     },
+     {
+      "name": "DIIs · NOV ఇప్పటివరకు",
+      "value": "−₹52,411 cr",
+      "col": "#2DD4BF",
+      "note": "నికర అమ్మకాలు, 17 Nov వరకు",
+      "beat": 1
+     }
+    ],
+    "note": "బుధవారం ప్రొవిజనల్ figures సాయంత్రం వస్తాయి"
+   },
+   "lines": [
+    [
+     "a",
+     "ఇది చూడండి. విదేశీ investors, purple రంగులో, ఈ ప్రతి రోజూ కొన్నారు."
+    ],
+    [
+     "a",
+     "మన domestic institutions, teal రంగులో, దాదాపు ప్రతి రోజూ అమ్మారు."
+    ],
+    [
+     "a",
+     "బుధవారం figures ఈరోజు సాయంత్రం వస్తాయి."
+    ]
+   ]
+  },
+  {
+   "type": "calendar",
+   "tag": "రేపు",
+   "spec": {
+    "dow": "గురువారం",
+    "day": "19",
+    "mon": "NOV 2026",
+    "source": [
+     "Angel One",
+     "ANI",
+     "NDTV Profit"
+    ],
+    "items": [
+     {
+      "kicker": "IPO ఓపెన్",
+      "icon": "pickaxe",
+      "title": "Mahanadi Coalfields · ₹8,981 కోట్ల ఆఫర్",
+      "sub": "Coal India అనుబంధ సంస్థ · షేరుకు ₹129–136 · 23 Nov న క్లోజ్",
+      "beat": 1
+     },
+     {
+      "kicker": "SME IPO ఓపెన్",
+      "icon": "key-round",
+      "title": "Watrana Rentals · ₹120 కోట్లు",
+      "sub": "షేరుకు ₹232–245 · NSE Emerge",
+      "beat": 2
+     },
+     {
+      "kicker": "గమనించండి",
+      "icon": "scale",
+      "title": "Margin trading rules పై SEBI",
+      "sub": "Chairman: ఇంకా నిర్ణయం లేదు · ఎక్కువ market hours అవకాశం తక్కువ",
+      "col": "#FFB547",
+      "beat": 3
+     }
+    ],
+    "theme": "n"
+   },
+   "lines": [
+    [
+     "n",
+     "వెళ్ళే ముందు, గురువారం ఏమున్నాయో చూద్దాం."
+    ],
+    [
+     "n",
+     "Coal India అనుబంధ సంస్థ Mahanadi Coalfields IPO open అవుతోంది. దాదాపు 9,000 కోట్ల రూపాయల issue."
+    ],
+    [
+     "n",
+     "చిన్న SME issue, Watrana Rentals కూడా open అవుతోంది."
+    ],
+    [
+     "n",
+     "SEBI మీద కూడా ఓ కన్నేసి ఉంచండి. Margin trading rules మీద ఇంకా నిర్ణయం తీసుకోలేదని chairman చెప్పారు."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "tag": "",
+   "spec": {},
+   "lines": [
+    [
+     "n",
+     "ఇదీ ఈరోజు market wrap. ఇవి కేవలం facts మాత్రమే, tips కాదు. మీ research మీరే చేసుకోండి. ప్రతి trading day కొత్త wrap కోసం, MarketSamachar ని subscribe చేసి bell icon నొక్కండి."
+    ]
+   ]
+  }
+ ],
+ "lang": "te",
+ "audio_dir": "audio/wrap-2026-11-18-te",
+ "footer": "విద్యా ప్రయోజనం కోసం మాత్రమే · పెట్టుబడి సలహా కాదు · SEBI రిజిస్టర్డ్ కాదు · Data: NSE, BSE, MCX, వార్తా సంస్థలు (ప్రతి స్క్రీన్‌పై source) · 18 Nov 2026 మార్కెట్ క్లోజ్",
+ "txt": {
+  "show": "మార్కెట్ ర్యాప్",
+  "source": "సోర్స్",
+  "prevClose": "నిన్నటి క్లోజ్",
+  "high": "గరిష్ఠం",
+  "open": "ఓపెన్",
+  "close": "క్లోజ్",
+  "low": "కనిష్ఠం",
+  "rose": "పెరిగాయి",
+  "fell": "పడ్డాయి",
+  "gainers": "టాప్ గెయినర్స్",
+  "losers": "టాప్ లూజర్స్",
+  "numday": "ఈరోజు నంబర్",
+  "fii": "FIIs (విదేశీ)",
+  "dii": "DIIs (దేశీయ)",
+  "flowUnit": "₹ కోట్లు, నికర, క్యాష్ మార్కెట్",
+  "ctaLine": "Subscribe చేసి bell నొక్కండి · ప్రతి ట్రేడింగ్ రోజూ కొత్త మార్కెట్ ర్యాప్",
+  "desks": {
+   "a": "మార్కెట్ డెస్క్",
+   "b": "కార్పొరేట్ డెస్క్",
+   "c": "గ్లోబల్ డెస్క్",
+   "r": "ఎకానమీ & కమోడిటీస్",
+   "n": "యాంకర్ డెస్క్"
+  }
+ },
+ "sarvam": {
+  "model": "bulbul:v3",
+  "language": "te-IN",
+  "speakers": {
+   "n": "priya",
+   "a": "aditya",
+   "b": "ritu",
+   "c": "shubh",
+   "r": "bulbul:v2:karun"
+  },
+  "pace": {
+   "r": 0.92
+  }
+ }
+}

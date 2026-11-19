@@ -101,6 +101,13 @@ def build(args):
             beats.append(round(cur, 3)); said.append(txt)
             if args.no_voice:
                 d = len(txt.split()) / 2.7
+            elif ep.get("audio_dir"):
+                fn = f"v{i:02d}_{j}.wav"; src = (ROOT / ep["audio_dir"] / fn)
+                a, sr = sf.read(src, dtype="float32", always_2d=False)
+                if a.ndim > 1: a = a.mean(axis=1)
+                nz = np.where(np.abs(a) > .004)[0]; a = a[max(0, nz[0] - 240): nz[-1] + 1200] * float(ep.get("audio_gain", 1))
+                sf.write(od / fn, a, sr); d = len(a) / sr; env[fn] = envelope(a, sr)
+                clips.append([fn, round(cur, 3), round(d, 3), who, opt.get("g")])
             else:
                 v = ep["voices"].get(who, ep["voices"]["n"])
                 sp = txt.replace("P/E", "P E").replace("FY", "F Y ").replace("₹", " rupees ")
@@ -122,7 +129,7 @@ def build(args):
     icons = {n: (idir / f"{n}.svg").read_text().split("-->")[-1].strip() for n in names if (idir / f"{n}.svg").exists()}
     spec = dict(mode="episode", industry=ep.get("industry"), icons=icons, pair=ep["pair"], slug=ep["slug"], angle=ep.get("angle"), show=ep.get("show", "STOCK FACE-OFF"),
                 format=fmt, opening=ep.get("opening"), look=ep["look"], motion=ep["motion"], music=MUSIC[ep["look"]],
-                voices=ep["voices"], hosts=ep.get("hosts", {}), stamp=ep.get("stamp"), ticker=ep.get("ticker"), total=round(t, 4), scenes=scenes, var={}, env=env)
+                voices=ep["voices"], hosts=ep.get("hosts", {}), stamp=ep.get("stamp"), ticker=ep.get("ticker"), txt=ep.get("txt"), footer=ep.get("footer"), lang=ep.get("lang", "en"), total=round(t, 4), scenes=scenes, var={}, env=env)
     (od / "spec.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False))
     (od / "spec.js").write_text("window.D=" + json.dumps(D, ensure_ascii=False) + ";window.V=" + json.dumps(spec, ensure_ascii=False) + ";")
     print(json.dumps(dict(slug=ep["slug"], total=round(t, 1), scenes=len(scenes), words=sum(len(" ".join(s["said"]).split()) for s in scenes))))
