@@ -6,7 +6,7 @@ const CAST={
  n:{skin:'#A9734D',shade:'#8E5D3B',hair:'#191210',cloth:'#145C55',lapel:'#0F4842',accent:'var(--g)',style:'moderator'},
  c:{skin:'#9E6A47',shade:'#84563A',hair:'#16100D',cloth:'#4F2A74',lapel:'#3C1F5A',accent:'var(--c)',style:'sweater',beard:true},
  r:{skin:'#B98460',shade:'#9C6B4A',hair:'#D6D8DC',cloth:'#5A1F2E',lapel:'#46172A',accent:'#E8C77A',style:'bandhgala',glasses:true,moustache:true,lines:true}};
-const HL={};function hostSVG(k,id,L){const c=CAST[k];L=L??(k==='b'||k==='c');HL[id]=L;
+const FEM=k=>k==='n'||k==='b';const HL={};function hostSVG(k,id,L){const c=CAST[k];L=L??(k==='b'||k==='c');HL[id]=L;
  const hair={a:`<path d="M110 214 C104 140 150 106 204 108 C258 110 298 146 290 212 C282 184 268 168 246 160 C214 176 168 176 134 166 C120 178 114 194 110 214 Z" fill="${c.hair}"/>`,
   b:`<path d="M114 202 C120 140 170 116 214 118 C250 122 282 142 290 194 C262 162 224 152 190 160 C160 170 134 188 114 202 Z" fill="${c.hair}"/>`,
   n:`<path d="M112 206 C108 142 154 112 204 112 C256 112 296 146 288 206 C276 168 246 148 200 148 C156 148 126 168 112 206 Z" fill="${c.hair}"/>`,
@@ -29,15 +29,21 @@ const HL={};function hostSVG(k,id,L){const c=CAST[k];L=L??(k==='b'||k==='c');HL[
    <ellipse cx="114" cy="238" rx="14" ry="22" fill="${c.shade}"/><ellipse cx="286" cy="238" rx="14" ry="22" fill="${c.shade}"/>
    ${k==='n'?`<circle cx="112" cy="262" r="5" fill="#E8C77A"/><circle cx="288" cy="262" r="5" fill="#E8C77A"/>`:''}
    <path d="M114 222 C114 302 160 340 200 340 C240 340 286 302 286 222 C286 160 250 128 200 128 C150 128 114 160 114 222 Z" fill="${c.skin}"/>
-   <circle cx="152" cy="268" r="16" fill="#E06B5A" opacity=".13"/><circle cx="248" cy="268" r="16" fill="#E06B5A" opacity=".13"/>
+   <ellipse cx="150" cy="258" rx="19" ry="12" fill="#E8735F" opacity="${FEM(k)?.26:.15}"/><ellipse cx="250" cy="258" rx="19" ry="12" fill="#E8735F" opacity="${FEM(k)?.26:.15}"/>
    ${hair}${c.lines?`<path d="M160 176 Q200 168 240 176 M166 190 Q200 183 234 190" stroke="${c.shade}" stroke-width="3" fill="none" opacity=".7"/>`:''}${c.moustache?`<path d="M170 292 C182 280 196 284 200 290 C204 284 218 280 230 292 C218 296 206 296 200 293 C194 296 182 296 170 292 Z" fill="${c.hair}"/>`:''}${c.beard?`<path d="M118 246 C122 312 160 346 200 346 C240 346 278 312 282 246 C272 292 242 318 200 320 C158 318 128 292 118 246 Z" fill="${c.hair}" opacity=".92"/><path d="M178 282 Q200 274 222 282 Q200 290 178 282 Z" fill="${c.hair}"/>`:''}
-   <g id="${id}_brow"><path d="M146 194 Q166 184 186 192" stroke="${c.hair}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M214 192 Q234 184 254 194" stroke="${c.hair}" stroke-width="6" fill="none" stroke-linecap="round"/></g>
-   <g id="${id}_eyes" style="transform-origin:200px 222px"><ellipse cx="166" cy="222" rx="14" ry="10" fill="#FBFBF8"/><ellipse cx="234" cy="222" rx="14" ry="10" fill="#FBFBF8"/>
-    <g id="${id}_pup"><circle cx="166" cy="223" r="6.5" fill="#2A1D16"/><circle cx="234" cy="223" r="6.5" fill="#2A1D16"/><circle cx="168" cy="221" r="2" fill="#fff"/><circle cx="236" cy="221" r="2" fill="#fff"/></g></g>
+   <g id="${id}_brow"><path d="M146 196 Q164 182 186 191" stroke="${c.brow||c.hair}" stroke-width="${FEM(k)?4.5:6.5}" fill="none" stroke-linecap="round"/><path d="M214 191 Q236 182 254 196" stroke="${c.brow||c.hair}" stroke-width="${FEM(k)?4.5:6.5}" fill="none" stroke-linecap="round"/></g>
+   <g id="${id}_eyes" style="transform-origin:200px 222px"><defs><clipPath id="${id}_ec"><path d="M147 224 Q166 205 185 222 Q166 236 147 224 Z"/><path d="M253 224 Q234 205 215 222 Q234 236 253 224 Z"/></clipPath></defs>
+    <path d="M147 224 Q166 205 185 222 Q166 236 147 224 Z" fill="#FCFBF7"/><path d="M253 224 Q234 205 215 222 Q234 236 253 224 Z" fill="#FCFBF7"/>
+    <g clip-path="url(#${id}_ec)"><g id="${id}_pup"><circle cx="166" cy="222" r="9.5" fill="#6B4226"/><circle cx="234" cy="222" r="9.5" fill="#6B4226"/><circle cx="166" cy="222" r="5" fill="#1E140F"/><circle cx="234" cy="222" r="5" fill="#1E140F"/>
+     <circle cx="169.5" cy="218.5" r="3" fill="#fff"/><circle cx="237.5" cy="218.5" r="3" fill="#fff"/><circle cx="163" cy="225.5" r="1.4" fill="#fff" opacity=".8"/><circle cx="231" cy="225.5" r="1.4" fill="#fff" opacity=".8"/></g></g>
+    <path d="M146 224 Q166 203 186 221" stroke="#22160F" stroke-width="${FEM(k)?4.5:3.5}" fill="none" stroke-linecap="round"/><path d="M254 224 Q234 203 214 221" stroke="#22160F" stroke-width="${FEM(k)?4.5:3.5}" fill="none" stroke-linecap="round"/>
+    ${FEM(k)?'<path d="M147 222 l-7 -4 M150 216 l-6 -6 M253 222 l7 -4 M250 216 l6 -6" stroke="#22160F" stroke-width="2.6" stroke-linecap="round"/>':''}
+    <path d="M151 231 Q166 238 181 230" stroke="${c.shade}" stroke-width="2.5" fill="none" opacity=".55"/><path d="M249 231 Q234 238 219 230" stroke="${c.shade}" stroke-width="2.5" fill="none" opacity=".55"/></g>
    ${c.glasses?`<g stroke="#2A2A2A" stroke-width="4" fill="rgba(255,255,255,.07)"><rect x="143" y="205" width="46" height="34" rx="11"/><rect x="211" y="205" width="46" height="34" rx="11"/><path d="M189 220 L211 220" fill="none"/></g>`:''}
-   <path d="M198 238 Q191 262 200 268 Q206 270 211 266" stroke="${c.shade}" stroke-width="4" fill="none" stroke-linecap="round"/>
-   <g id="${id}_mouth"><path id="${id}_lip" d="M182 294 Q200 302 218 294" stroke="#6B2E2A" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <ellipse id="${id}_mo" cx="200" cy="296" rx="16" ry="0" fill="#4A1A1A"/><ellipse id="${id}_te" cx="200" cy="290" rx="11" ry="0" fill="#F6F2EC"/><ellipse id="${id}_to" cx="200" cy="302" rx="9" ry="0" fill="#C4566A"/></g></g>
+   <path d="M199 244 Q194 260 199 265" stroke="${c.shade}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".75"/><path d="M191 266 Q200 272 209 266" stroke="${c.shade}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+   <g id="${id}_mouth"><g id="${id}_lip"><path d="M176 289 Q200 316 224 289 Q200 299 176 289 Z" fill="${FEM(k)?'#B8434F':'#7A3A33'}"/><path d="M182 292 Q200 302 218 292 Q200 297 182 292 Z" fill="#FBF7F2"/><path d="M176 289 Q200 316 224 289" stroke="${FEM(k)?'#9C3340':'#5E2A25'}" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+     <path d="M170 284 Q172 291 176 293" stroke="${c.shade}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".6"/><path d="M230 284 Q228 291 224 293" stroke="${c.shade}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".6"/></g>
+    <ellipse id="${id}_mo" cx="200" cy="298" rx="16" ry="0" fill="#4A1A1A"/><ellipse id="${id}_te" cx="200" cy="290" rx="11" ry="0" fill="#F6F2EC"/><ellipse id="${id}_to" cx="200" cy="302" rx="9" ry="0" fill="#C4566A"/></g></g>
   <g id="${id}_arm" style="transform-origin:${L?110:290}px 560px;opacity:0"><path d="M${L?110:290} 560 L${L?120:280} 420" stroke="${c.cloth}" stroke-width="50" stroke-linecap="round"/>
    <circle cx="${L?120:280}" cy="402" r="28" fill="${c.skin}"/><path d="M${L?136:264} 384 l${L?14:-14} -26" stroke="${c.skin}" stroke-width="14" stroke-linecap="round"/></g></svg>`}
 const hash=(s,n)=>{let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))%9973;return (h*n*7919)%1000/1000};

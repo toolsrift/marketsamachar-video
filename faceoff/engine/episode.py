@@ -26,6 +26,21 @@ SPEED = {"documentary": 1.06, "debate": 1.1, "quiz": 1.08, "newsdesk": 1.16, "bu
 GAP = {"documentary": .34, "debate": .42, "quiz": .3, "newsdesk": .22, "bullbear": .4, "panel": .38, "countdown": .3, "wrap": .32}
 
 
+def vstyle(K, v):
+    """'hf_alpha' or a blend like 'hf_alpha*0.75+af_bella*0.25' (optional '@0.94' speed suffix)."""
+    v = v.split("@")[0]
+    if "+" not in v and "*" not in v: return v
+    tot = None
+    for part in v.split("+"):
+        name, w = (part.split("*") + ["1"])[:2]
+        s = K.get_voice_style(name.strip()) * float(w)
+        tot = s if tot is None else tot + s
+    return tot
+
+def vspeed(v):
+    base = float(v.split("@")[1]) if "@" in v else 1.0
+    return base * (1.08 if v.startswith("am_") else 1)
+
 def recent(hist, key, n):
     return [h.get(key) for h in hist[-n:] if h.get(key)]
 
@@ -89,7 +104,7 @@ def build(args):
             else:
                 v = ep["voices"].get(who, ep["voices"]["n"])
                 sp = txt.replace("P/E", "P E").replace("FY", "F Y ").replace("₹", " rupees ")
-                a, sr = K.create(sp, voice=v, speed=SPEED[fmt] * (1.08 if v.startswith("am_") else 1), lang="en-gb" if v.startswith("b") else "en-us")
+                a, sr = K.create(sp, voice=vstyle(K, v), speed=SPEED[fmt] * vspeed(v), lang="en-gb" if v.startswith("b") else "en-us")
                 a = np.asarray(a, dtype=np.float32); nz = np.where(np.abs(a) > .004)[0]; a = a[max(0, nz[0] - 240): nz[-1] + 1200]
                 fn = f"v{i:02d}_{j}.wav"; sf.write(od / fn, a, sr); d = len(a) / sr; env[fn] = envelope(a, sr)
                 clips.append([fn, round(cur, 3), round(d, 3), who, opt.get("g")])

@@ -19,11 +19,11 @@
   "circle"
  ],
  "voices": {
-  "n": "af_bella",
-  "a": "am_michael",
-  "b": "af_heart",
-  "c": "am_fenrir",
-  "r": "bm_george"
+  "n": "hf_alpha*0.75+af_bella*0.25",
+  "a": "hm_psi*0.7+am_michael*0.3",
+  "b": "hf_beta*0.75+af_heart*0.25",
+  "c": "hm_omega*0.7+am_fenrir*0.3",
+  "r": "hm_omega*0.6+bm_george*0.4@0.94"
  },
  "hosts": {
   "n": {

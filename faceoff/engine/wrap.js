@@ -45,8 +45,8 @@ E.coldopen=W((sp,S)=>{const i=S._i;let h=`<div class="ab" id="co_a${i}" style="l
  <div class="ab num" id="co_n${i}" style="left:140px;top:300px;font-size:260px;line-height:1;color:${sp.col||DNC};opacity:0">${sp.big}</div>
  <div class="ab" id="co_l${i}" style="left:150px;top:590px;width:860px;font-family:var(--fh);font-size:56px;line-height:1.15;opacity:0">${sp.label}</div>`;
  (sp.stamps||[]).forEach((x,k)=>{h+=`<div class="ab" id="co_s${k}_${i}" style="left:${150+k*430}px;top:${790}px;padding:14px 26px;border-radius:14px;border:4px solid ${TN(x.v)};font-family:var(--fh);font-size:46px;color:${TN(x.v)};opacity:0;white-space:nowrap">${x.name} ${PCT(x.v)}</div>`});
- return {html:h,anim(t,b){rise('co_k'+i,t,BT(b,0),.4,20);pop('co_n'+i,t,BT(b,0)+.1,.5,.6);countStr('co_n'+i,t,BT(b,0)+.1,1.4,sp.big);rise('co_l'+i,t,BT(b,0)+.6,.5,30);
-  const a=P(t,BT(b,0),.8);st('co_a'+i,{opacity:a,transform:`translateY(${(1-eo(a))*-120}px) rotate(${-4+4*eo(a)}deg)`});
+ return {html:h,anim(t,b){const s0=Math.min(BT(b,0),.1);rise('co_k'+i,t,s0,.4,20);pop('co_n'+i,t,s0+.1,.5,.6);countStr('co_n'+i,t,s0+.1,1.4,sp.big);rise('co_l'+i,t,s0+.6,.5,30);
+  const a=P(t,s0,.8);st('co_a'+i,{opacity:a,transform:`translateY(${(1-eo(a))*-120}px) rotate(${-4+4*eo(a)}deg)`});
   const cr=document.getElementById(`co${i}_crack`);if(cr)cr.setAttribute('stroke-dashoffset',320*(1-eio(P(t,BT(b,sp.crackBeat??1),.7))));
   [0,1,2,3,4].forEach(k=>{const p=eio(P(t,BT(b,sp.crackBeat??1)+.5+k*.06,.9)),g=document.getElementById(`co${i}_g${k}`);if(g)g.setAttribute('transform',`translate(${(k%2?1:-1)*p*14} ${p*(12+k*6)})`)});
   (sp.stamps||[]).forEach((x,k)=>{const s=BT(b,x.beat??1),p=P(t,s,.35);st(`co_s${k}_${i}`,{opacity:cl(p*4),transform:`rotate(-4deg) scale(${2-eo(p)})`})})}}});

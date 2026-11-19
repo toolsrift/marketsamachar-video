@@ -49,6 +49,7 @@ for i, s in enumerate(spec["scenes"]):
         if T == "numday": ev += [(st + B(0) + .2, "impact-bass-1", .45)]
         if T == "flows": ev += [(st + B(sp.get("beat", 0)) + .2 + k * .08, "blip-low", .12) for k in range(len(sp.get("days", [])))]
         if T == "calendar": ev += [(st + B(0), "whoosh-short", .3)] + [(st + B(x.get("beat", k + 1)), "click-soft", .45) for k, x in enumerate(sp.get("items", []))]
+        if T == "cta": ev += [(st + 2.4 + 1.25, "click", .5), (st + 2.4 + 1.32, "notification", .35)]
         if T == "podium": ev += [(st + B(x) + .05, "riser2", .25) for x in sp.get("revealBeats", [1, 2, 3])[:-1]] + [(st + B(sp.get("revealBeats", [1, 2, 3])[-1]) + .4, "chime", .5)]
         if T == "scorecard": ev += [(st + B(r.get("beat", 0)) + .3, PAL["pop"], .22) for r in sp.get("rows", [])]
         if T == "timeline": ev += [(st + B(x.get("beat", k + 1)), PAL["pop"], .3) for k, x in enumerate(sp.get("items", []))]
