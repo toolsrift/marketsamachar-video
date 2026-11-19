@@ -15,9 +15,10 @@ import base64, json, os, pathlib, sys, time, urllib.request, urllib.error
 
 API = "https://api.sarvam.ai/text-to-speech"
 
-def tts(text, speaker, model, lang, pace, key):
+def tts(text, speaker, model, lang, pace, key, temperature=None):
     body = {"text": text, "target_language_code": lang, "speaker": speaker, "model": model,
             "pace": pace, "speech_sample_rate": 24000}
+    if temperature is not None: body["temperature"] = temperature   # bulbul:v3: 0.01-1.0, higher = more expressive
     req = urllib.request.Request(API, data=json.dumps(body).encode(), method="POST",
                                  headers={"api-subscription-key": key, "Content-Type": "application/json"})
     for attempt in range(4):
@@ -34,7 +35,7 @@ def main():
     ep = json.load(open(sys.argv[1], encoding="utf-8")); cfg = ep.get("sarvam", {})
     key = os.environ.get("SARVAM_API_KEY") or sys.exit("Set SARVAM_API_KEY first.")
     model0, lang = cfg.get("model", "bulbul:v3"), cfg.get("language", "te-IN")
-    spk, pace = cfg.get("speakers", {}), cfg.get("pace", {})
+    spk, pace, temp = cfg.get("speakers", {}), cfg.get("pace", {}), cfg.get("temperature", {})
     def voice(who):
         s = spk.get(who, spk.get("n", "priya")); parts = s.split(":")
         return (":".join(parts[:2]), parts[2]) if len(parts) == 3 else (model0, s)
@@ -44,7 +45,7 @@ def main():
         for who in ["n", "a", "b", "c", "r"]:
             m, s = voice(who)
             line = next((l[1] for sc in ep["scenes"] for l in sc["lines"] if l[0] == who), "నమస్కారం")
-            (out / f"sample_{who}_{s}.wav").write_bytes(tts(line, s, m, lang, pace.get(who, 1.0), key))
+            (out / f"sample_{who}_{s}.wav").write_bytes(tts(line, s, m, lang, pace.get(who, 1.0), key, temp.get(who)))
             print("sample", names.get(who, who), m, s)
         print("Samples saved in", out); return
     n = 0
@@ -55,7 +56,7 @@ def main():
             fn = out / f"v{i:02d}_{j}.wav"
             if fn.exists(): continue
             m, s = voice(who)
-            fn.write_bytes(tts(txt, s, m, lang, pace.get(who, 1.0), key)); n += 1
+            fn.write_bytes(tts(txt, s, m, lang, pace.get(who, 1.0), key, temp.get(who))); n += 1
             print(f"{fn.name}  {who}:{s}  {txt[:50]}")
     print(f"Done: {n} new clips in {out}. Zip this folder and send it back.")
 

@@ -97,7 +97,7 @@ def build(args):
             who, txt, opt = ln[0], ln[1], (ln[2] if len(ln) > 2 else {})
             if who == "pause":
                 beats.append(round(cur, 3)); cur += float(txt); continue
-            if prev and prev != who: cur += .15          # a beat of air when the speaker changes
+            if prev and prev != who: cur += .3          # a beat of air when the speaker changes
             beats.append(round(cur, 3)); said.append(txt)
             if args.no_voice:
                 d = len(txt.split()) / 2.7
@@ -106,6 +106,10 @@ def build(args):
                 a, sr = sf.read(src, dtype="float32", always_2d=False)
                 if a.ndim > 1: a = a.mean(axis=1)
                 nz = np.where(np.abs(a) > .004)[0]; a = a[max(0, nz[0] - 240): nz[-1] + 1200] * float(ep.get("audio_gain", 1))
+                if ep.get("audio_norm_db") is not None:   # even loudness across hosts, no clipping
+                    v = a[np.abs(a) > .02]; rms = np.sqrt(np.mean(v ** 2)) if len(v) else 1e-3
+                    a = a * (10 ** (ep["audio_norm_db"] / 20) / rms); pk = np.abs(a).max()
+                    if pk > .9: a = a * (.9 / pk)
                 sf.write(od / fn, a, sr); d = len(a) / sr; env[fn] = envelope(a, sr)
                 clips.append([fn, round(cur, 3), round(d, 3), who, opt.get("g")])
             else:
