@@ -88,8 +88,9 @@ def build(args):
     fmt = ep["format"]; LEAD, TAIL = .8, .75
     if not args.no_voice:
         import numpy as np, soundfile as sf
-        from kokoro_onnx import Kokoro
-        K = Kokoro(str(KDIR / "kokoro-v1.0.onnx"), str(KDIR / "voices-v1.0.bin"))
+        if not ep.get("audio_dir"):   # Telugu/Sarvam episodes bring their own clips; Kokoro only for English
+            from kokoro_onnx import Kokoro
+            K = Kokoro(str(KDIR / "kokoro-v1.0.onnx"), str(KDIR / "voices-v1.0.bin"))
     env = {}; t = 0.0; scenes = []
     for i, sc in enumerate(ep["scenes"]):
         cur = LEAD; beats = []; clips = []; said = []; prev = None
